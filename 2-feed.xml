@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>Clases Variadas</title>
+<link>https://variadas-feed-q7m2x.github.io/</link>
+<language>es</language>
+<description>Clases variadas para escuchar.</description>
+<itunes:author>Clases Variadas</itunes:author>
+<itunes:summary>Clases variadas para escuchar.</itunes:summary>
+<itunes:explicit>false</itunes:explicit>
+<itunes:image href="https://variadas-feed-q7m2x.github.io/3-cover.jpg"/>
+<image><url>https://variadas-feed-q7m2x.github.io/3-cover.jpg</url><title>Clases Variadas</title><link>https://variadas-feed-q7m2x.github.io/</link></image>
+<itunes:category text="Religion &amp; Spirituality"/>
+<itunes:owner><itunes:name>Clases Variadas</itunes:name></itunes:owner>
+<item>
+<title>Age 13. One Letter. | Interview with Rav Yosef Zvi Rimon</title>
+<description>Age 13. One Letter. | Interview with Rav Yosef Zvi Rimon</description>
+<pubDate>Sun, 29 Nov 2026 16:05:00 +0000</pubDate>
+<guid isPermaLink="false">clases-variadas-004</guid>
+<enclosure url="https://variadas-feed-q7m2x.github.io/1-clase4.mp3" length="5094418" type="audio/mpeg"/>
+<itunes:duration>1698</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>למה עבודת האלילים הייתה הגיונית יותר | הרב יהושע ענבל</title>
+<description>למה עבודת האלילים הייתה הגיונית יותר | הרב יהושע ענבל</description>
+<pubDate>Sun, 29 Nov 2026 03:10:00 +0000</pubDate>
+<guid isPermaLink="false">clases-variadas-003</guid>
+<enclosure url="https://variadas-feed-q7m2x.github.io/1-clase3.mp3" length="637297" type="audio/mpeg"/>
+<itunes:duration>54</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>הרב יהושע ענבל ושרגי שוהם - ההפתעה של חנוכה ונס פך השמן</title>
+<description>הרב יהושע ענבל ושרגי שוהם - ההפתעה של חנוכה ונס פך השמן</description>
+<pubDate>Sat, 28 Nov 2026 23:45:00 +0000</pubDate>
+<guid isPermaLink="false">clases-variadas-002</guid>
+<enclosure url="https://variadas-feed-q7m2x.github.io/1-clase2.mp3" length="5818454" type="audio/mpeg"/>
+<itunes:duration>1939</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>שיעור רב יוני איך ללמד - איך מלמדים</title>
+<description>שיעור רב יוני איך ללמד - איך מלמדים</description>
+<pubDate>Fri, 27 Nov 2026 05:06:00 +0000</pubDate>
+<guid isPermaLink="false">clases-variadas-001</guid>
+<enclosure url="https://variadas-feed-q7m2x.github.io/1-clase1.mp3" length="20185775" type="audio/mpeg"/>
+<itunes:duration>6728</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+</channel>
+</rss>
